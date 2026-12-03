@@ -13,11 +13,12 @@ public class Principal {
         return numero;
     }
     /**
-     *
+     * punto g eeee
      * @author Javier Rodríguez-Alarcón <9602488@alumnos.ufv.es>
      * @since 27/11/2026
      */
     public static void main(String[] args) {
+        Javier.getBanner("Ejemplos");
         // construir objetos
         Javier javier = new Javier();
         Perros perro = new Perros();
@@ -33,6 +34,8 @@ public class Principal {
         perro.dormir();
         perro.ladrar();
         System.out.println(perro.getInfo());
+
+        // si quiero instanciar un objeto perro sin saber su edad
 
         System.out.println(javier.getRandomLetra());
         System.out.println("Bye!!!");
