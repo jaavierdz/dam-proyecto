@@ -13,6 +13,8 @@ public class Coche {
      * @param marca {@code String} La marca del coche
      * @param modelo {@code String} El modelo del coche
      * @param anio {@code int} Año del coche
+     * @author Javier Rodríguez-Alarcón <9602488@alumnos.ufv.es>
+     * @since 3 Diciembre 2026
      */
     public Coche(String marca, String modelo, int anio) {
         this.anio = anio;
