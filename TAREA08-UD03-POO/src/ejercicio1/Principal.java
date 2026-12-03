@@ -14,7 +14,6 @@ public class Principal {
         // constructores de objetos
         Coche coche1 = new Coche("Ford", "SMax TDCi", 2008);
         Coche coche2 = new Coche("Renault", "Austral", 2026);
-        Javier javier = new Javier();
 
         // cosas del coche 1
         System.out.println("==Coche 1==");
@@ -28,9 +27,23 @@ public class Principal {
         System.out.println("==Coche 2==");
         System.out.println("Marca: " + coche2.getMarca());
         System.out.println("Modelo: " + coche2.getModelo());
-        System.out.println("Año construccion: " + coche2.getAnio());
+        System.out.println("Año construccion: " + coche2.getAnio() + "\n");
 
-        System.out.println(javier.getRandomLetra());
+        // aqui juego yo un poco ok
+        coche1.acelerar();
+        coche2.frenar();
+
+        coche1.setAnio(2006);
+        coche2.setMarca("BYD");
+
+        System.out.println("\n"+ coche1.getAnio() +"\n");
+        System.out.println(coche2.getMarca());
+
+        boolean evaluarInstancia = coche1 instanceof Coche;
+        if (evaluarInstancia) {
+            System.out.println("Si, coche1 es instancia de la clase Coche (coche1 instanceof Coche)");
+        }
+        System.out.println(Javier.getRandomLetra());
         System.out.println("\nBye!!!");
     }
 }
