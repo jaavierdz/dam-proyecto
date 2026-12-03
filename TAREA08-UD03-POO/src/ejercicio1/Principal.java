@@ -5,8 +5,10 @@ import javier.Javier;
 public class Principal {
 
     /**
+     * Crear varios objetos de la clase Coche con el constructor creado.
+     * Para cada objeto, mostrar todos sus atributos por pantalla.
      *
-     * @author Javier Rodríguez-Alarcón <9602488@alumnos.ufv.es>
+     * Javier Rodríguez-Alarcón - <a href="mailto:9602488@alumnos.ufv.es">9602488@alumnos.ufv.es</a>
      * @since 27/11/2026
      */
     public static void main(String[] args) {
