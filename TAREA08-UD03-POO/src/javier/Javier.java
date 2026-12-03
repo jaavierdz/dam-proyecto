@@ -13,6 +13,11 @@ import java.util.Random;
     O alguna cancion que poner en la lista
     (Y si, esta totalmente hecho por mi, sin usar IA)
  */
+
+/**
+ * Clase con útiles para mi. No es evaluable ok?
+ * @author Javier Rodríguez-Alarcón - <a href="mailto:9602488@alumnos.ufv.es">9602488@alumnos.ufv.es</a>
+ */
 public class Javier {
 
     // colorcillos para el intelliJ
@@ -174,6 +179,36 @@ public class Javier {
                     Ocasión para jugarte
                     La vida en una partida
                     Y las dos te la jugaste
+                    """),
+            new Cancion("Ave María", "David Bisbal", """
+                    Ave María, ¿cuándo serás mía?
+                    Si me quisieras, todo te daría
+                    Ave María, ¿cuándo serás mía?
+                    Al mismo cielo yo te llevaría
+                    """),
+            new Cancion("Buleria", "David Bisbal", """
+                    Bulería, bulería, tan dentro del alma mía
+                    Es la sangre de la tierra en que nací
+                    Bulería, bulería, más te quiero cada día
+                    De ti vivo enamorado desde que te vi
+                    """),
+            new Cancion("Libre", "Nino Bravo", """
+                    Libre, como el sol cuando amanece
+                    Yo soy libre, como el mar
+                    Libre, como el ave que escapó de su prisión
+                    Y puede al fin volar
+                    """),
+            new Cancion("Un beso y una flor", "Nino Bravo", """
+                    Al partir un beso y una flor
+                    Un "te quiero", una caricia y un adiós
+                    Es ligero equipaje
+                    Para un tan largo viaje
+                    Las penas pesan en el corazón
+                    Más allá del mar habrá un lugar
+                    Donde el sol cada mañana brille más
+                    Forjarán mi destino
+                    Las piedras del camino
+                    Lo que nos es querido siempre queda atrás
                     """)
     );
 
