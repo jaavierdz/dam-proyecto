@@ -199,4 +199,15 @@ public class Javier {
         }
         return filtradas.get(RANDOM.nextInt(filtradas.size())).toString();
     }
+    private static String banner(String nombrePractica) {
+        return CYAN + "\n===[" + nombrePractica + "]===" + "\n" + AMARILLO +
+                "Javier Rodríguez-Alarcón <9602488@alumnos.ufv.es>" + RESET + "\n";
+    }
+    public static void getBanner(String nombrepractica) {
+        // el instanceof lo aprendi del minecraft
+        if (!(nombrepractica instanceof String)) {
+            return;
+        }
+        System.out.println(banner(nombrepractica));
+    }
 }
