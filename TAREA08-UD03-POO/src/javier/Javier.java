@@ -121,7 +121,7 @@ public class Javier {
                 Quiero ser la escoba que en tu vida barra la tristeza
                 Quiero ser tu incertidumbre y sobre todo tu certeza
                 """),
-            new Cancion("La Mujer Pantera", "Melendi", """
+            new Cancion("Un recuerdo que olvidar", "Melendi", """
                 Ella es la mujer pantera que cruzó en patera las olas del mar
                 Y dio la vida entera por un segundo de libertad
                 Busca, pero nunca encuentra forma de escapar de aquella fortaleza
@@ -129,7 +129,7 @@ public class Javier {
                 Era sin duda la princesa en aquel bar
                 Y hoy es tan solo un recuerdo que olvidar
                 """),
-            new Cancion("Hablando en Plata", "Melendi", """
+            new Cancion("Gatos Celestes", "Melendi", """
                 Y la luna brindando por ellas
                 Las más bellas, las botellas
                 Y la noche pasando de todo
@@ -147,7 +147,7 @@ public class Javier {
                 Y el llorar no me hase daño siempre y cuando tú no llore', ay
                 (Ala) siempre y cuando tú no llore', ah-ay
                 """),
-            new Cancion("Cheque al Portamor", "Melendi", """
+            new Cancion("Barbie de Extrarradio", "Melendi", """
                 Tú subes como la marea
                 Yo bajo como la tensión
                 Pa' mí es como un rompecabezas
