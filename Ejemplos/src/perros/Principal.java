@@ -34,7 +34,7 @@ public class Principal {
         perro.ladrar();
         System.out.println(perro.getInfo());
 
-        System.out.println(javier.getLetra(2));
+        System.out.println(javier.getRandomLetra());
         System.out.println("Bye!!!");
     }
 }
