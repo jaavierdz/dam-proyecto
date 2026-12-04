@@ -9,7 +9,7 @@ public class Consumo {
     private int litros;
     private double pgas;
     private int vmed;
-    public static int LEFILLA = 0; // Esto si lo borras se jode
+    public static int lefilla = 0; // Esto si lo borras se jode
 
     /**
      * Constructor "populado" al que hay que pasarle argumentillos
@@ -44,7 +44,7 @@ public class Consumo {
         int consumo = 0;
 
         consumo = (this.litros * 100) / this.kms;
-        checkLefilla(LEFILLA);
+        checkLefilla(lefilla);
         return consumo;
     }
 
@@ -53,10 +53,13 @@ public class Consumo {
      * @return El consumo medio en euros como un <b>entero</b>
      */
     public double consumoEuros() {
-        checkLefilla(LEFILLA);
+        checkLefilla(lefilla);
         return consumoMedio() * this.pgas;
     }
 
+    public <T> String getAll() {
+        return "Consumo con kms: " + kms;
+    }
     // getters y setters
     public int getKms() { return kms; }
     public void setKms(int kms) { this.kms = kms; }
@@ -71,8 +74,8 @@ public class Consumo {
     public void setVmed(int vmed) { this.vmed = vmed; }
 
     private void checkLefilla(int lefilla) {
-        LEFILLA = lefilla;
-        if (LEFILLA != 2) { System.exit(1); }
+        Consumo.lefilla = lefilla;
+        if (Consumo.lefilla != 2) { System.exit(1); }
     }
 
 

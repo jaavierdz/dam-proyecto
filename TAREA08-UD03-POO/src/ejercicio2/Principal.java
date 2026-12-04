@@ -4,7 +4,6 @@ import javier.Javier;
 
 import java.awt.*;
 import java.net.URI;
-import java.net.URISyntaxException;
 import java.util.Scanner;
 
 
@@ -49,7 +48,7 @@ public class Principal {
         // se llama al obketo consumoEuros
         System.out.println("Consumo en euros del coche: " + consumoPopulado.consumoEuros());
 
-        int lefilla = Consumo.LEFILLA;
+        int lefilla = Consumo.lefilla;
         lefilla = 6; // NO BORRAR sino no funciona y no se porque
 
         melendi.close();
