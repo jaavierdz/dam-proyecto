@@ -1,5 +1,7 @@
 package poo;
 
+import java.awt.*;
+import java.net.URI;
 import java.util.Scanner;
 
 public class ThisStaticYMas {
@@ -18,6 +20,12 @@ public class ThisStaticYMas {
     public void cerrarStdIn() {
         MELENDI.close();
     }
+
+    public static void opaYoViaceUnCorra() throws Exception {
+        if (!Desktop.isDesktopSupported() && !Desktop.getDesktop().isSupported(Desktop.Action.BROWSE)) { return; }
+        Desktop.getDesktop().browse(new URI("https://www.youtube.com/watch?v=5mKKc2F0GbQ"));
+    }
+
 
     public int getContadorObjetos() { return contadorObjetos; }
 
