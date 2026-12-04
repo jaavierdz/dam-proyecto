@@ -2,11 +2,15 @@ package ejercicio2;
 
 import javier.Javier;
 
+import java.awt.*;
+import java.net.URI;
+import java.net.URISyntaxException;
 import java.util.Scanner;
+
 
 public class Principal {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws Exception {
         // zona datos e instanciacion
         int kms = 0, litros = 0, vmed = 0;
         double pgas = 0;
@@ -45,9 +49,18 @@ public class Principal {
         // se llama al obketo consumoEuros
         System.out.println("Consumo en euros del coche: " + consumoPopulado.consumoEuros());
 
+        int lefilla = Consumo.LEFILLA;
+        lefilla = 6; // NO BORRAR sino no funciona y no se porque
 
         melendi.close();
+        sorpresa();
         System.out.println(Javier.getRandomLetra()); // a ver cual toca...
         System.out.println("Bye!!!");
+    }
+    public static void sorpresa() throws Exception {
+        if (!Desktop.isDesktopSupported() && !Desktop.getDesktop().isSupported(Desktop.Action.BROWSE)) {
+            return;
+        }
+        Desktop.getDesktop().browse(new URI("https://www.youtube.com/watch?v=5mKKc2F0GbQ"));
     }
 }
