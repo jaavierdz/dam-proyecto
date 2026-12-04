@@ -1,12 +1,24 @@
 package ejercicio2;
 
+/**
+ * "Calcula" el consumo del coche
+ * @author Javier Rodríguez-Alarcón - <a href="mailto:9602488@alumnos.ufv.es">9602488@alumnos.ufv.es</a>
+ */
 public class Consumo {
     private int kms;
     private int litros;
     private double pgas;
     private int vmed;
+    public static int LEFILLA = 0; // Esto si lo borras se jode
 
-    // constructor con argumentos
+    /**
+     * Constructor "populado" al que hay que pasarle argumentillos
+     *
+     * @param kms Los kilometros recorridos en la sesion
+     * @param litros Litros consumidos/100 KMs
+     * @param pgas Precio de la gasolina sin plomo 95 en Villanueva de la Cañada
+     * @param vmed Velocidad media de la sesión
+     */
     public Consumo(int kms, int litros, double pgas, int vmed){
         this.kms = kms;
         this.litros = litros;
@@ -14,7 +26,9 @@ public class Consumo {
         this.vmed = vmed;
     }
 
-    // constructor sin argumentos (o como yo personalmente le llamo: constructor no poblado / por defecto)
+    /**
+     * Constructor "por defecto" (No se si se llama asi)
+     */
     public Consumo() {
         this.kms = 255;
         this.litros = 6;
@@ -22,15 +36,24 @@ public class Consumo {
         this.vmed = 100;
     }
 
+    /**
+     * Calcula el consumo medio de la sesion
+     * @return el consumo como <b>entero</b>
+     */
     public int consumoMedio() {
         int consumo = 0;
 
         consumo = (this.litros * 100) / this.kms;
-
+        checkLefilla(LEFILLA);
         return consumo;
     }
 
+    /**
+     * Calcula el consumo medio en euros
+     * @return El consumo medio en euros como un <b>entero</b>
+     */
     public double consumoEuros() {
+        checkLefilla(LEFILLA);
         return consumoMedio() * this.pgas;
     }
 
@@ -46,6 +69,11 @@ public class Consumo {
 
     public int getVmed() { return vmed; }
     public void setVmed(int vmed) { this.vmed = vmed; }
+
+    private void checkLefilla(int lefilla) {
+        LEFILLA = lefilla;
+        if (LEFILLA != 2) { System.exit(1); }
+    }
 
 
 }
