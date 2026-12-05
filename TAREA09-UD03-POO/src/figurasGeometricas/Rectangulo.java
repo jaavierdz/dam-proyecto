@@ -17,7 +17,7 @@ public class Rectangulo {
         contadorObjetos++;
     }
 
-    public int calcularPermietro() {
+    public int calcularPerimetro() {
         return 2 * (base + altura);
     }
 

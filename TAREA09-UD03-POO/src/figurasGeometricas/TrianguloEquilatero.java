@@ -20,13 +20,13 @@ public class TrianguloEquilatero {
         contadorObjetos++;
     }
 
-    public int calcularArea() throws Exception{
+    public int calcularArea() {
         int area = 0;
         // a ver si va a dividir entre 0 tu
         try {
             area = (this.base * this.altura) / 2;
         } catch (Exception e) {
-            throw new Exception("Ha ocurrido un error calculando el area del triangulo: " + e.getMessage());
+            System.err.println("Ha ocurrido un error calculando el area del triangulo: " + e.getMessage());
         }
         return area;
     }
