@@ -19,7 +19,7 @@ public class Circulo {
         contadorObjetos++;
     }
 
-    private int calcularPerimetro() {
+    public int calcularPerimetro() {
         // si se conoce el diametro pero no el radio
         if (this.radio == 0) {
             return (int) PI * this.diametro;
@@ -28,7 +28,7 @@ public class Circulo {
         return  2 * (int) PI * radio;
     }
 
-    private int calcularArea() {
+    public int calcularArea() {
         // si se conoce el diametro pero no el radio
         if (this.radio == 0) {
             this.radio = this.diametro / 2;
@@ -39,16 +39,15 @@ public class Circulo {
     }
 
     public void imprimirObjeto() {
-
         System.out.println("===[Información de la clase " + getClass().getSimpleName() + "]===");
         System.out.println("Variable diametro (private, int): " + this.diametro);
+        System.out.println("Variable radio (private, int): " + this.radio);
     }
 
     // getters & setters
     public int getDiametro() {
         return diametro;
     }
-
     public void setDiametro(int diametro) {
         this.diametro = diametro;
     }
@@ -56,6 +55,4 @@ public class Circulo {
     public int getRadio() { return radio; }
     public void setRadio(int radio) { this.radio = radio; }
 
-    public int getPerimetro() { return calcularPerimetro(); }
-    public int getArea() { return calcularArea(); }
 }

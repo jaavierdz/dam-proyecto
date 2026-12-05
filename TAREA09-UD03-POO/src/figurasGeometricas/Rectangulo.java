@@ -1,14 +1,43 @@
 package figurasGeometricas;
 
 public class Rectangulo {
+    private int base;
+    private int altura;
 
-    /**
-     *
-     * @author Javier Rodríguez-Alarcón <9602488@alumnos.ufv.es>
-     * @since 04/12/2026
-     */
-    public static void main(String[] args) {
+    public static int contadorObjetos = 0;
 
-        System.out.println("Bye!!!");
+    public Rectangulo(int base, int altura) {
+        this.base = base;
+        this.altura = altura;
+        contadorObjetos++;
     }
+    public Rectangulo() {
+        this.base = 5;
+        this.altura = 4;
+        contadorObjetos++;
+    }
+
+    public int calcularPermietro() {
+        return 2 * (base + altura);
+    }
+
+    public int calcularArea() {
+        return base * altura;
+    }
+
+    public void imprimirObjeto() {
+        System.out.println("===[Información de la clase " + getClass().getSimpleName() + "]===");
+        System.out.println("Variable base (private, int): " + this.base);
+        System.out.println("Variable altura (private, int): " + this.altura);
+    }
+
+    // getters y setters
+    public int getBase() { return this.base; }
+    public void setBase(int base) { this.base = base; }
+
+    public int getAltura() { return this.altura; }
+    public void setAltura(int altura) { this.altura = altura; }
+
+
+
 }
