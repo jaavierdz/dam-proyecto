@@ -15,6 +15,12 @@ public class Principal {
         mostrarMenu();
 
         MELENDI.close();
+
+        System.out.println("Objetos creados por clase:");
+        System.out.println("Circulo: " + Circulo.contadorObjetos);
+        System.out.println("Rectangulo: " + Rectangulo.contadorObjetos);
+        System.out.println("TrianguloEquilatero: " + TrianguloEquilatero.contadorObjetos);
+
         System.out.println(Javier.getRandomLetra());
         System.out.println("Bye!!!");
     }
